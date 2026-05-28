@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
@@ -34,6 +34,13 @@
         "a": 1,
         "rgb": 16376495
       }
+    },
+    {
+      "query": "section:(php)",
+      "color": {
+        "a": 1,
+        "rgb": 5431473
+      }
     }
   ],
   "collapse-display": false,
@@ -46,6 +53,6 @@
   "repelStrength": 4.47916666666667,
   "linkStrength": 0.489583333333333,
   "linkDistance": 123,
-  "scale": 0.7132754626224321,
+  "scale": 0.7132754626224294,
   "close": true
 }

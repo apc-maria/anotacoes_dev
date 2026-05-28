@@ -4,67 +4,101 @@
     "type": "split",
     "children": [
       {
-        "id": "ebf773edc550f49d",
+        "id": "01321401ae8e002f",
         "type": "tabs",
         "children": [
           {
-            "id": "975faae45c61ad9d",
+            "id": "2a527d5db7504bd4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Back-End/Funções PHP.md",
+                "file": "Banco de dados/Banco de Dados.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Funções PHP"
+              "title": "Banco de Dados"
             }
           },
           {
-            "id": "95312c55e0eb1f3a",
+            "id": "9953cd60b1a2e89e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Anotações.md",
+                "file": "Back-End/Orientação a Objetos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anotações"
+              "title": "Orientação a Objetos"
             }
           },
           {
-            "id": "6720ba340400d11b",
+            "id": "904823fe3c807f7c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Back-End/PHP.md",
+                "file": "coisas/ideias.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PHP"
+              "title": "ideias"
             }
           },
           {
-            "id": "f74288fe0fc9914f",
+            "id": "6e21169df771d2f2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "pesquisar sobre.md",
+                "file": "Front-End/Front-End.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "pesquisar sobre"
+              "title": "Front-End"
+            }
+          },
+          {
+            "id": "15ef6f84d24b7a1a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          },
+          {
+            "id": "e9c0316b2c7fc654",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Servidores Web.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Servidores Web"
+            }
+          },
+          {
+            "id": "5a0840f04d9be150",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -121,7 +155,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "ed1705e795d7dddb",
@@ -137,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Back-End/PHP.md",
+                "file": "Back-End/Diferenças Prog Procedural X POO/Programação Procedural.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +181,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para PHP"
+              "title": "Links inversos para Programação Procedural"
             }
           },
           {
@@ -156,12 +190,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Back-End/PHP.md",
+                "file": "Back-End/Diferenças Prog Procedural X POO/Programação Procedural.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links de saída para PHP"
+              "title": "Links de saída para Programação Procedural"
             }
           },
           {
@@ -199,17 +233,17 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Back-End/PHP.md",
+                "file": "Back-End/Diferenças Prog Procedural X POO/Programação Procedural.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de PHP"
+              "title": "Sumário de Programação Procedural"
             }
           },
           {
-            "id": "e82bd3f3ce911d0e",
+            "id": "4ad67fd5866949a4",
             "type": "leaf",
             "state": {
               "type": "mermaid-toolbar-view",
@@ -235,23 +269,76 @@
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
-      "mermaid-tools:Open Mermaid Toolbar": false
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "6720ba340400d11b",
+  "floating": {
+    "id": "15bc7333e1511132",
+    "type": "floating",
+    "children": [
+      {
+        "id": "52419de6068b00f0",
+        "type": "window",
+        "children": [
+          {
+            "id": "fcb82b7c1f7a1146",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "f1c076f359b76ab9",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://github.com/kevinmkchin/Obsidian-GitHub-Sync",
+                    "title": "GitHub - kevinmkchin/Obsidian-GitHub-Sync: Sync Obsidian vault to personal GitHub · GitHub",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "GitHub - kevinmkchin/Obsidian-GitHub-Sync: Sync Obsidian vault to personal GitHub · GitHub"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 448,
+        "y": 116,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "f1c076f359b76ab9",
   "lastOpenFiles": [
-    "pesquisar sobre.md",
     "Anotações.md",
+    "Sem título.base",
+    "Servidores Web.md",
+    "coisas/pesquisar sobre.md",
+    "coisas",
+    "Back-End/Orientação a Objetos.md",
+    "Banco de dados/Banco de Dados.md",
+    "coisas/ideias.md",
+    "Front-End/Front-End.md",
     "Back-End/Funções PHP.md",
     "Back-End/PHP.md",
-    "Servidores Web.md",
-    "Back-End/JSON.md",
-    "Back-End/pass-by-reference-vs-pass-by-value-animation.gif",
-    "Back-End/Composer.md",
-    "Formatos de dados.md",
     "Back-End/Back-End.md",
+    "Back-End/Composer.md",
+    "fazer.md",
+    "Front-End/CSS.md",
+    "Front-End/Bootstrap.md",
+    "Back-End/JSON.md",
+    "Back-End/Diferenças Prog Procedural X POO/Programação Procedural.md",
+    "Progamação Orientada a Objetos.md",
+    "Orientada a Objetos.md",
+    "Back-End/Diferenças Prog Procedural X POO/index.php",
+    "Back-End/Diferenças Prog Procedural X POO",
+    "Back-End/pass-by-reference-vs-pass-by-value-animation.gif",
+    "Formatos de dados.md",
     "Banco de dados/Funções.md",
-    "Pasted image 20260519100833.png",
-    "Sem título"
+    "Pasted image 20260519100833.png"
   ]
 }

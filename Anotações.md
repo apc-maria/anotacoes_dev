@@ -7,7 +7,7 @@ Repositório criado para acompanhar evolução durante o processo de aprendizage
 * **IDs**: utiliza snake_case para separar. 
     * ex: `menu_id`
 
-## **Convenção de [[Versionamento Git]]**
+## Convenção de [[Versionamento Git]]
 É uma ferramenta de controle de versão, tem como função: registrar alterações e criar ramificações (branches) para testar novas implementações e reverter erros. 
 
 ### **Criação de branches**

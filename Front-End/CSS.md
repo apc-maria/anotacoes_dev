@@ -1,3 +1,4 @@
+
 ## Estrutura e Sintaxe
 Sua anatomia básica possui uma regra, composta por um seletor e um bloco de declaração.
 *   O **seletor** indica a quem a regra se aplica, e o **bloco de declaração** contém uma ou mais declarações aplicadas ao elemento selecionado.
@@ -14,6 +15,7 @@ Eles vão à procura de elementos que correspondem ao padrão definido. Existem 
 *   **Classe:** seleciona elementos pela classe, usando um ponto `.` seguido do nome da classe.
 *   **ID:** seleciona elementos pelo ID, usando uma hashtag `#` seguida do nome do id.
 
+A classe que é definida no arquivo [[HTML]]
 #### **Propriedades**
 Controlam tudo, desde a cor do texto até o tamanho da borda, passando pela fonte e espaçamento. O CSS possui centenas de propriedades diferentes, o que proporciona um amplo controle sobre a aparência da página web.
 #### **Valores e Unidades**

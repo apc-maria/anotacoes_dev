@@ -3,7 +3,6 @@
 php <-> arquivo html
 php <-> web server
 web server <-> web browser
-
 ```mermaid 
 graph LR 
 Browser[Web Browser] <--> Server[Web Server] 

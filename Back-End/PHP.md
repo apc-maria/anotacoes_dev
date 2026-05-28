@@ -2,6 +2,7 @@ Para exibirmos dados em php possuímos as seguintes opções:
 - echo: para mostrar um texto ou uma variável
 - print: para mostrar um texto
 var_dump(); - serve para mostrar o conteúdo da variável e seu tipo. 
+para anotações com comentários de mais linhas utilize `/**` 
 ## Variáveis 
 Utilizamos **`$`** para declarar uma variável, como por exemplo: 
 - `$nome="maria";` para declarar uma string devemos informar o valor entre aspas. 
@@ -36,7 +37,7 @@ As variáveis ​​superglobais do PHP são:
 #### Métodos GET x POST 
 - **GET (buscar dados)**: Os dados são enviados visíveis na URL. É limitado em tamanho e ideal para consultas, buscas ou listagens. Pode ser salvo nos favoritos, mas nunca deve ser usado para senhas ou dados sensíveis. 
 	- Use para: páginas de buscas, listagens de produtos, ou para acessar um artigo. Com endereço de e-mail ou os termos de busca ficam na URL, fica fácil salvar a página nos favoritos. 
-- **POST (enviar dados)**: Os dados vão ocultos no corpo (body) da requisição. Não tem limite de tamanho e é idei
+- **POST (enviar dados)**: Os dados vão ocultos no corpo (body) da requisição. Não tem limite de tamanho e é ideial.
 	- formulários de login, cadastros de usuários, envio de arquivos ou pagamentos. Isso garante que senhas e dados confidenciais não fiquem expostos no histórico ou na barra de endereço.
 **POST/redirect/GET**
 ### Concatenação e Interpolação
@@ -212,20 +213,11 @@ $variavel[
 #### array assossiativo 
 Cria um mapa de valores, como se fosse um dicionário. 
 
-[[Funções PHP]]
+## [[Funções PHP]]
 
 
-## Orientação a Objetos 
-### Namespaces 
-são usados para evitar conflitos de nomes entre classes, interfaces, funções e constantes. São utilizados para agrupar códigos relacionados sob um nome, que evita conflitos de nomenclatura quando o código cresce ou quando se utiliza código de multiplas fontes.
-Devem ser declarados no início de um arquivo PHP, usando a palavra-chave `namespace`, seguida por um nome.
-Ex: 
-```php
-<?php
-namespace Html;
-?>
-```
 
+[[Orientação a Objetos]]
 [[JSON]]
 [[html]]
 [[banco de dados]]
